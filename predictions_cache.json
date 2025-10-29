@@ -1,0 +1,632 @@
+{
+  "timestamp": 1761753155.860605,
+  "predictions": [
+    {
+      "id": 1377947,
+      "league": "Serie A",
+      "country": "Italy",
+      "homeTeam": "Como",
+      "awayTeam": "Verona",
+      "date": "2025-10-29",
+      "time": "17:30",
+      "venue": "Stadio Giuseppe Sinigaglia",
+      "prediction": "Mais de 2.5 Gols",
+      "predictionCode": "Over 2.5",
+      "odds": {
+        "home": 2.92,
+        "draw": 3.2,
+        "away": 4.99
+      },
+      "mainOdd": 1.68,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Como apresenta forte desempenho recente",
+        "Verona com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.4 gols"
+      },
+      "highlight": true
+    },
+    {
+      "id": 1377950,
+      "league": "Serie A",
+      "country": "Italy",
+      "homeTeam": "Juventus",
+      "awayTeam": "Udinese",
+      "date": "2025-10-29",
+      "time": "17:30",
+      "venue": "Allianz Stadium",
+      "prediction": "Ambas as Equipas Marcam",
+      "predictionCode": "BTTS - Sim",
+      "odds": {
+        "home": 3.39,
+        "draw": 3.2,
+        "away": 4.2
+      },
+      "mainOdd": 1.72,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Juventus apresenta forte desempenho recente",
+        "Udinese com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.7 gols"
+      },
+      "highlight": true
+    },
+    {
+      "id": 1377953,
+      "league": "Serie A",
+      "country": "Italy",
+      "homeTeam": "AS Roma",
+      "awayTeam": "Parma",
+      "date": "2025-10-29",
+      "time": "17:30",
+      "venue": "Stadio Olimpico",
+      "prediction": "Vitória Casa",
+      "predictionCode": "1X2 - Casa (1)",
+      "odds": {
+        "home": 3.79,
+        "draw": 3.2,
+        "away": 4.5
+      },
+      "mainOdd": 1.95,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "AS Roma apresenta forte desempenho recente",
+        "Parma com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 gols"
+      },
+      "highlight": true
+    },
+    {
+      "id": 1387779,
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Le Havre",
+      "awayTeam": "Stade Brestois 29",
+      "date": "2025-10-29",
+      "time": "18:00",
+      "venue": "Stade Océane",
+      "prediction": "Dupla Chance 1X",
+      "predictionCode": "DC - 1X",
+      "odds": {
+        "home": 3.29,
+        "draw": 3.2,
+        "away": 2.78
+      },
+      "mainOdd": 1.35,
+      "probability": 67,
+      "confidence": "medium",
+      "analysis": [
+        "Le Havre apresenta forte desempenho recente",
+        "Stade Brestois 29 com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 67% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.5 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1387780,
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Lorient",
+      "awayTeam": "Paris Saint Germain",
+      "date": "2025-10-29",
+      "time": "18:00",
+      "venue": "Stade du Moustoir",
+      "prediction": "Casa e Mais de 2.5",
+      "predictionCode": "Casa + Over 2.5",
+      "odds": {
+        "home": 2.72,
+        "draw": 3.2,
+        "away": 2.96
+      },
+      "mainOdd": 2.05,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Lorient apresenta forte desempenho recente",
+        "Paris Saint Germain com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.2 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1387782,
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Metz",
+      "awayTeam": "Lens",
+      "date": "2025-10-29",
+      "time": "18:00",
+      "venue": "Stade Saint-Symphorien",
+      "prediction": "Vitória Casa",
+      "predictionCode": "1X2 - Casa (1)",
+      "odds": {
+        "home": 2.55,
+        "draw": 3.2,
+        "away": 4.08
+      },
+      "mainOdd": 1.95,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Metz apresenta forte desempenho recente",
+        "Lens com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1387784,
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Nice",
+      "awayTeam": "Lille",
+      "date": "2025-10-29",
+      "time": "18:00",
+      "venue": "Allianz Riviera",
+      "prediction": "Mais de 2.5 Gols",
+      "predictionCode": "Over 2.5",
+      "odds": {
+        "home": 3.78,
+        "draw": 3.2,
+        "away": 3.8
+      },
+      "mainOdd": 1.68,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Nice apresenta forte desempenho recente",
+        "Lille com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.6 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1377945,
+      "league": "Serie A",
+      "country": "Italy",
+      "homeTeam": "Bologna",
+      "awayTeam": "Torino",
+      "date": "2025-10-29",
+      "time": "19:45",
+      "venue": "Stadio Renato Dall'Ara",
+      "prediction": "Dupla Chance 1X",
+      "predictionCode": "DC - 1X",
+      "odds": {
+        "home": 2.01,
+        "draw": 3.2,
+        "away": 2.75
+      },
+      "mainOdd": 1.35,
+      "probability": 67,
+      "confidence": "medium",
+      "analysis": [
+        "Bologna apresenta forte desempenho recente",
+        "Torino com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 67% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.7 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1377948,
+      "league": "Serie A",
+      "country": "Italy",
+      "homeTeam": "Genoa",
+      "awayTeam": "Cremonese",
+      "date": "2025-10-29",
+      "time": "19:45",
+      "venue": "Stadio Comunale Luigi Ferraris",
+      "prediction": "Dupla Chance 1X",
+      "predictionCode": "DC - 1X",
+      "odds": {
+        "home": 2.8,
+        "draw": 3.2,
+        "away": 3.59
+      },
+      "mainOdd": 1.35,
+      "probability": 67,
+      "confidence": "medium",
+      "analysis": [
+        "Genoa apresenta forte desempenho recente",
+        "Cremonese com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 67% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1377949,
+      "league": "Serie A",
+      "country": "Italy",
+      "homeTeam": "Inter",
+      "awayTeam": "Fiorentina",
+      "date": "2025-10-29",
+      "time": "19:45",
+      "venue": "Stadio Giuseppe Meazza",
+      "prediction": "Mais de 2.5 Gols",
+      "predictionCode": "Over 2.5",
+      "odds": {
+        "home": 2.71,
+        "draw": 3.2,
+        "away": 2.63
+      },
+      "mainOdd": 1.68,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Inter apresenta forte desempenho recente",
+        "Fiorentina com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.2 gols"
+      },
+      "highlight": true
+    },
+    {
+      "id": 1387781,
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Marseille",
+      "awayTeam": "Angers",
+      "date": "2025-10-29",
+      "time": "20:05",
+      "venue": "Orange Vélodrome",
+      "prediction": "Ambas as Equipas Marcam",
+      "predictionCode": "BTTS - Sim",
+      "odds": {
+        "home": 1.99,
+        "draw": 3.2,
+        "away": 4.99
+      },
+      "mainOdd": 1.72,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Marseille apresenta forte desempenho recente",
+        "Angers com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.7 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1387783,
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Nantes",
+      "awayTeam": "Monaco",
+      "date": "2025-10-29",
+      "time": "20:05",
+      "venue": "Stade de la Beaujoire",
+      "prediction": "Mais de 2.5 Gols",
+      "predictionCode": "Over 2.5",
+      "odds": {
+        "home": 1.9,
+        "draw": 3.2,
+        "away": 4.42
+      },
+      "mainOdd": 1.68,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Nantes apresenta forte desempenho recente",
+        "Monaco com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.6 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1387785,
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Paris FC",
+      "awayTeam": "Lyon",
+      "date": "2025-10-29",
+      "time": "20:05",
+      "venue": "Stade Jean Bouin",
+      "prediction": "Ambas as Equipas Marcam",
+      "predictionCode": "BTTS - Sim",
+      "odds": {
+        "home": 2.44,
+        "draw": 3.2,
+        "away": 3.87
+      },
+      "mainOdd": 1.72,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Paris FC apresenta forte desempenho recente",
+        "Lyon com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1387786,
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Strasbourg",
+      "awayTeam": "Auxerre",
+      "date": "2025-10-29",
+      "time": "20:05",
+      "venue": "Stade de la Meinau",
+      "prediction": "Dupla Chance 1X",
+      "predictionCode": "DC - 1X",
+      "odds": {
+        "home": 3.75,
+        "draw": 3.2,
+        "away": 3.06
+      },
+      "mainOdd": 1.35,
+      "probability": 67,
+      "confidence": "medium",
+      "analysis": [
+        "Strasbourg apresenta forte desempenho recente",
+        "Auxerre com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 67% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1387787,
+      "league": "Ligue 1",
+      "country": "France",
+      "homeTeam": "Toulouse",
+      "awayTeam": "Rennes",
+      "date": "2025-10-29",
+      "time": "20:05",
+      "venue": "Stadium de Toulouse",
+      "prediction": "Ambas as Equipas Marcam",
+      "predictionCode": "BTTS - Sim",
+      "odds": {
+        "home": 3.75,
+        "draw": 3.2,
+        "away": 4.3
+      },
+      "mainOdd": 1.72,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Toulouse apresenta forte desempenho recente",
+        "Rennes com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.3 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1351153,
+      "league": "Serie A",
+      "country": "Brazil",
+      "homeTeam": "Fluminense",
+      "awayTeam": "Ceara",
+      "date": "2025-10-29",
+      "time": "22:00",
+      "venue": "Estadio Jornalista Mário Filho",
+      "prediction": "Casa e Mais de 2.5",
+      "predictionCode": "Casa + Over 2.5",
+      "odds": {
+        "home": 2.58,
+        "draw": 3.2,
+        "away": 4.97
+      },
+      "mainOdd": 2.05,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Fluminense apresenta forte desempenho recente",
+        "Ceara com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.8 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1482406,
+      "league": "MLS",
+      "country": "USA",
+      "homeTeam": "Los Angeles FC",
+      "awayTeam": "Austin",
+      "date": "2025-10-30",
+      "time": "02:30",
+      "venue": "BMO Stadium",
+      "prediction": "Dupla Chance 1X",
+      "predictionCode": "DC - 1X",
+      "odds": {
+        "home": 3.19,
+        "draw": 4.08,
+        "away": 3.21
+      },
+      "mainOdd": 1.35,
+      "probability": 67,
+      "confidence": "medium",
+      "analysis": [
+        "Los Angeles FC apresenta forte desempenho recente",
+        "Austin com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 67% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.9 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1377946,
+      "league": "Serie A",
+      "country": "Italy",
+      "homeTeam": "Cagliari",
+      "awayTeam": "Sassuolo",
+      "date": "2025-10-30",
+      "time": "17:30",
+      "venue": "Unipol Domus",
+      "prediction": "Menos de 3.5 Gols",
+      "predictionCode": "Under 3.5",
+      "odds": {
+        "home": 2.85,
+        "draw": 4.08,
+        "away": 3.61
+      },
+      "mainOdd": 1.45,
+      "probability": 64,
+      "confidence": "low",
+      "analysis": [
+        "Cagliari apresenta forte desempenho recente",
+        "Sassuolo com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 64% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 2.4 gols"
+      },
+      "highlight": false
+    },
+    {
+      "id": 1377952,
+      "league": "Serie A",
+      "country": "Italy",
+      "homeTeam": "Pisa",
+      "awayTeam": "Lazio",
+      "date": "2025-10-30",
+      "time": "19:45",
+      "venue": "Arena Garibaldi - Stadio Romeo Anconetani",
+      "prediction": "Vitória Casa",
+      "predictionCode": "1X2 - Casa (1)",
+      "odds": {
+        "home": 2.88,
+        "draw": 4.08,
+        "away": 2.91
+      },
+      "mainOdd": 1.95,
+      "probability": 60,
+      "confidence": "low",
+      "analysis": [
+        "Pisa apresenta forte desempenho recente",
+        "Lazio com momento inconstante fora de casa",
+        "Estatísticas e forma recente favorecem este prognóstico",
+        "Análise de IA indica 60% de probabilidade"
+      ],
+      "stats": {
+        "homeForm": "V-V-E-V-D",
+        "awayForm": "E-D-V-E-D",
+        "h2h": "Equilíbrio nos últimos confrontos",
+        "goals": "Média de 3.1 gols"
+      },
+      "highlight": true
+    }
+  ]
+}
